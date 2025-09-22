@@ -1,0 +1,107 @@
+/* Page Styling */
+body {
+  font-family: sans-serif;
+  margin: 0;
+  color: #e5e7eb;
+  /* Use background image with dark gradient overlay */
+  background: 
+    linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)),
+    url("background.jpg") no-repeat center center fixed;
+  background-size: cover;
+  line-height: 1.5;
+}
+
+/* Panels */
+.panel {
+  background: rgba(30, 41, 59, 0.92);
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+
+/* Header */
+.site-header {
+  text-align: center;
+  padding: 25px 10px;
+  background: linear-gradient(90deg, #1e3a8a, #2563eb);
+  color: white;
+  border-bottom: 5px solid #22d3ee;
+}
+.site-header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+.site-header h2 {
+  margin: 8px 0;
+  font-size: 1.2rem;
+}
+.welcome {
+  font-size: 1.5rem;
+  margin-top: 10px;
+  color: #facc15;
+  font-weight: bold;
+}
+
+/* Profile Image */
+.profile-pic {
+  display: block;
+  margin: 15px auto;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #22d3ee;
+}
+
+/* Zebra Table */
+table.zebra {
+  width: 90%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+table.zebra tr:nth-child(odd) { background: #334155; }
+table.zebra tr:nth-child(even) { background: #1e293b; }
+table.zebra td { padding: 12px; text-align: center; }
+
+/* Links */
+a {
+  color: #38bdf8;
+  font-weight: bold;
+  text-decoration: none;
+}
+a:hover {
+  color: #facc15;
+  text-decoration: underline;
+  transition: color 0.3s ease-in-out;
+}
+
+/* Highlight rule */
+.highlight {
+  color: #f87171;
+  font-weight: bold;
+}
+
+/* Quote */
+.quote {
+  font-style: italic;
+  text-align: center;
+  border-left: 6px solid #38bdf8;
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 8px;
+  color: #e2e8f0;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  font-size: 0.95rem;
+  background: #0f172a;
+  padding: 15px;
+  border-radius: 0 0 12px 12px;
+}
+.footer a { color: #38bdf8; }
+.footer a:hover { color: #facc15; }
